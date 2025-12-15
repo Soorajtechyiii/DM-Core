@@ -1,0 +1,38 @@
+{% extends "telecaller_base.html" %}
+
+{% block title %}Telecaller Dashboard{% endblock %}
+
+{% block content %}
+<div class="container-fluid mt-4">
+    <div class="row g-4">
+
+<div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-phone-volume card-icon" style="color: rgb(28, 187, 36);"></i>
+        <h5 class="card-title">Calls Made</h5>
+        <p class="card-count">120</p>
+        <p class="card-description">Total number of client calls made today</p>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-user-plus card-icon" style="color: rgb(185, 131, 15);"></i>
+        <h5 class="card-title">Leads Generated</h5>
+        <p class="card-count">35</p>
+        <p class="card-description">New potential clients added from calls</p>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-handshake card-icon" style="color: rgb(239, 62, 43);"></i>
+        <h5 class="card-title">Conversions</h5>
+        <p class="card-count">8</p>
+        <p class="card-description">Clients successfully converted from leads</p>
+    </div>
+</div>
+
+    </div>
+</div>
+{% endblock %}

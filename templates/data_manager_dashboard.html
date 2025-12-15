@@ -1,0 +1,40 @@
+{% extends "data_manager_base.html" %}
+
+{% block title %}Data Manager Dashboard{% endblock %}
+
+{% block content %}
+<div class="container-fluid mt-4">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-bullhorn card-icon" style="color: rgb(28, 187, 36);"></i>
+        <h5 class="card-title">Active Campaigns</h5>
+        <p class="card-count">12</p>
+        <p class="card-description">Running marketing campaigns across platforms</p>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-user-plus card-icon" style="color: rgb(177, 238, 24);"></i>
+        <h5 class="card-title">New Leads</h5>
+        <p class="card-count">245</p>
+        <p class="card-description">Leads generated through ads and SEO</p>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="dashboard-card">
+        <i class="fas fa-chart-line card-icon" style="color: rgb(14, 138, 214);"></i>
+        <h5 class="card-title">Conversions</h5>
+        <p class="card-count">68</p>
+        <p class="card-description">Successful client acquisitions this month</p>
+    </div>
+</div>
+
+
+
+    </div>
+</div>
+{% endblock %}

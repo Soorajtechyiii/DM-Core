@@ -1,0 +1,46 @@
+{% extends "head_base.html" %}
+
+{% block title %}DigitalMarketing Head Dashboard{% endblock %}
+
+{% block content %}
+<div class="container-fluid mt-4">
+    <h3 class="fw-bold mb-4">Employee Management</h3>
+
+    <div class="row g-4">
+
+        <!-- View Employees -->
+        <div class="col-md-4">
+            <a href="{% url 'head_view_employees' %}" class="text-decoration-none">
+                <div class="dashboard-card text-center" style="cursor:pointer;">
+                    <i class="fas fa-user-group card-icon" style="color:#17a2b8;"></i>
+                    <h5 class="card-title mt-2">View Employees</h5>
+                    <p class="card-description">See all employees under your department</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Allocate Employees -->
+        <div class="col-md-4">
+            <a href="{% url 'head_allocate_employees' %}" class="text-decoration-none">
+                <div class="dashboard-card text-center" style="cursor:pointer;">
+                    <i class="fas fa-share-from-square card-icon" style="color:#ffc107;"></i>
+                    <h5 class="card-title mt-2">Allocate Employees</h5>
+                    <p class="card-description">Assign employees to team leads</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Allocated List -->
+        <div class="col-md-4">
+            <a href="{% url 'head_allocated_list' %}" class="text-decoration-none">
+                <div class="dashboard-card text-center" style="cursor:pointer;">
+                    <i class="fas fa-list-check card-icon" style="color:#28a745;"></i>
+                    <h5 class="card-title mt-2">Allocated List</h5>
+                    <p class="card-description">View and manage allocations</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

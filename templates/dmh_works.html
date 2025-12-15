@@ -1,0 +1,43 @@
+{% extends "head_base.html" %}
+
+{% block title %}DigitalMarketing Head Dashboard{% endblock %}
+
+
+
+{% block content %}
+<div class="container-fluid mt-4">
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <a href="{% url 'task_page' %}" style="text-decoration: none; color:white;">
+            <div class="dashboard-card">
+                    <i class="fas fa-tasks card-icon" style="color: #00bcd4;"></i>
+                    <h5 class="card-title">Task We Provide</h5>
+                    <p class="card-description">List of services or assignments that we offer to our clients.</p>
+                </div>
+            </a>
+        </div>
+      
+        <div class="col-md-4">
+            <a href="{% url 'register_client' %}" style="text-decoration: none; color:white;">
+                <div class="dashboard-card">
+                    <i class="fas fa-plus card-icon" style="color: #ff9800;"></i>
+                    <h5 class="card-title">Register Client</h5>
+                    <p class="card-description">To add a new client or customer to our system or platform.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="{% url 'registered_work' %}" style="text-decoration: none; color:white;">
+                <div class="dashboard-card">
+                    <i class="fas fa-briefcase card-icon" style="color: #e91e63"></i>
+                    <h5 class="card-title">Registered Work</h5>
+                    <p class="card-description">Set up a new task, project or piece of work within the system.</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
